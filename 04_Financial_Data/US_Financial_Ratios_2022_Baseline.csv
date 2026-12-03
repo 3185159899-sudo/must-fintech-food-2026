@@ -1,0 +1,10 @@
+﻿Ticker,Company,SubIndustry,Fiscal_Year,Fiscal_Year_End,Total_Assets_USD,Common_Equity_USD,Equity_Field,Data_Source,Source_URL
+CAG,"Conagra Brands, Inc.",包装及冷冻食品,2022,2022-05-29,22435100000.0,8787700000.0,Common Stock Equity (excl. noncontrolling interests),"SEC 10-Q (Period Ended May 29, 2022)",https://www.sec.gov/Archives/edgar/data/23217/000143774922023764/cag20220828_10q.htm
+CPB,The Campbell's Company,包装及冷冻食品,2022,2022-07-31,11892000000.0,3331000000.0,Common Stock Equity (excl. noncontrolling interests),"SEC 10-Q (Period Ended July 31, 2022)",https://www.sec.gov/Archives/edgar/data/16732/000001673222000156/cpb-20221030.htm
+GIS,"General Mills, Inc.",包装及冷冻食品,2022,2022-05-29,31090100000.0,10542400000.0,Common Stock Equity (excl. noncontrolling interests),"SEC Form 8-K Ex. 99 (Period Ended May 29, 2022)",https://www.sec.gov/Archives/edgar/data/40704/000119312523176744/d41355dex99.htm
+HRL,Hormel Foods Corporation,肉制品加工,2022,2022-10-31,13306919000.0,7535284000.0,Common Stock Equity,yfinance balance_sheet,https://finance.yahoo.com/quote/HRL/balance-sheet/
+HSY,The Hershey Company,休闲零食,2022,2022-12-31,10948820000.0,3299544000.0,Common Stock Equity,yfinance balance_sheet,https://finance.yahoo.com/quote/HSY/balance-sheet/
+JBSS,"John B. Sanfilippo & Son, Inc.",休闲零食,2022,2022-06-30,447262000.0,278821000.0,Common Stock Equity (excl. noncontrolling interests),"SEC 10-K Item 6 Selected Financial Data (Period Ended June 30, 2022)",https://www.sec.gov/Archives/edgar/data/880117/000095017024099489/jbss-20240627.htm
+MDLZ,"Mondelez International, Inc.",休闲零食,2022,2022-12-31,71161000000.0,26883000000.0,Common Stock Equity,yfinance balance_sheet,https://finance.yahoo.com/quote/MDLZ/balance-sheet/
+PPC,Pilgrim's Pride Corporation,肉制品加工,2022,2022-12-31,9255769000.0,2840814000.0,Common Stock Equity,yfinance balance_sheet,https://finance.yahoo.com/quote/PPC/balance-sheet/
+TSN,"Tyson Foods, Inc.",肉制品加工,2022,2022-10-01,36821000000.0,19702000000.0,Common Stock Equity (excl. noncontrolling interests),"SEC 10-Q (Period Ended October 1, 2022)",https://www.sec.gov/Archives/edgar/data/100493/000010049323000025/tsn-20221231.htm
